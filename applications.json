@@ -1,0 +1,23 @@
+
+{
+  "applications": [
+    {
+      "name": "IT Helpdesk",
+      "description": "Submit IT support tickets and report technical problems.",
+      "url": "https://helpdesk.internal.eastafricangrowers.org/#login",
+      "keywords": ["helpdesk", "ticket", "IT support", "technical issue"]
+    },
+    {
+      "name": "HR Portal",
+      "description": "Access employee HR services.",
+      "url": "https://hr.company.com",
+      "keywords": ["HR", "leave", "employee portal"]
+    },
+     {
+      "name": "Focus X",
+      "description": "Access employee FocusX system.",
+      "url": "https://focusx.eastafricangrowers.com:3443/focusx",
+      "keywords": ["FocusX", "focus", "focusx"]
+    }
+  ]
+}
